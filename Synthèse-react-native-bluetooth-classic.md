@@ -1,11 +1,13 @@
-React-native-bluetooth-classic est une librairie React Native permettant d'utiliser les fonctionnalités Bluetooth sur Android et sur IOS. Elle est basée sur la librairie [react-native-bluetooth-serial](https://github.com/rusel1989/react-native-bluetooth-serial) et a pour but de compléter l'implémentation sous IOS en remplaçant le framework [Core Bluetooth](https://developer.apple.com/documentation/corebluetooth) par l'utilisation de [External Accessory](https://developer.apple.com/documentation/externalaccessory/eaaccessory). 
+React-native-bluetooth-classic est une librairie React Native permettant d'utiliser les fonctionnalités Bluetooth sur Android et sur IOS. Elle est basée sur les librairie [react-native-bluetooth-serial](https://github.com/rusel1989/react-native-bluetooth-serial) et [react-native-bluetooth-serial-next](https://github.com/nuttawutmalee/react-native-bluetooth-serial-next). Elle a pour but de compléter l'implémentation de BLE (Bluetooth Low Energy) sous IOS en remplaçant le framework [Core Bluetooth](https://developer.apple.com/documentation/corebluetooth) par l'utilisation de [External Accessory](https://developer.apple.com/documentation/externalaccessory/eaaccessory). 
 
 Cette librairie utilise l'[autolinking](https://github.com/react-native-community/cli/blob/main/docs/autolinking.md) de React Native qui permets à un projet de facilement trouver et utiliser le code propre à sa plateforme contenue dans la librairie.
+
+### ⚠️ Il y a peut être possibilité d'utiliser la librairie avec expo : https://github.com/kenjdavidson/react-native-bluetooth-classic/blob/4186ace8c968697540af011ad31ccdeeb1208db1/docs/content/expo/index.mdx
 
 
 # Versions
 
-Des changements importants ont étés fait pour React Native 0.60. L'auteur de cette librairie ne sait pas si ces changements affecteront le fonctionnement de celle-ci. Il faut donc veiller à être vigilant.
+Des changements importants ont étés fait pour React Native 0.60. L'auteur de cette librairie ne sait pas si ces changements affecteront le fonctionnement de celle-ci. Il faut donc veiller à être vigilant. **Attention** : la librairie n'utilise pas le versionnement sémantique pour définir ses versions. Elle utilise le versionnement de type : ``<bluetooth-classic-version>.<lowest-react-native-version>.<release-version>``.
 
 
 Version | React Native | Android | IOS | Notable Changes
@@ -26,10 +28,15 @@ La librairie est sous licence MIT permettant à chacun de la modifier, la distri
 
 La documentation entière de la librairie est disponible [ici](https://kenjdavidson.com/react-native-bluetooth-classic/)
 
-Pour utiliser la librairie, importez là avec : 
+Pour utiliser la librairie, installez-là avec nom et importez là. 
+```
+$ npm install react-native-bluetooth-classic --save
+```
 ```
 import RNBluetoothClassic, { BluetoothEventType } from 'react-native-bluetooth-classic';
 ```
+
+
 
 
 # Bibliographie

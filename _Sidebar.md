@@ -31,8 +31,8 @@
 
 # 5. Sprints
 
-* [[Sprint 1]]
-* [[Sprint 2]]
+* [[Sprint 1 (pré-scission)]]
+* [[Sprint 2 (pré-scission)]]
 * [[Sprint 3]]
 * [[Sprint 4]]
 * [[Sprint 5]]

@@ -26,14 +26,15 @@ Par ex :
 La US est couverte par plusieurs tests unitaires, et tous les tests passent Le taux de couverture de test de la US est de min XX % Le client a testé lui-même la US et l'a validée Au moins un autre développeur a fait une "review de code" Le code de la US est déployé sur la branche production La documentation de la US est réalisée ... ]
 
 # Epics
-- ### [US 19](/DEVASHISH7777/projet-integration/issues/18) : En tant qu'utilisateur des bracelets, j'aimerais pouvoir configurer la sensibilité des vibrations des bracelets afin de mieux sentir les vibrations.
+
 - ### [US 1.3](/DEVASHISH7777/projet-integration/issues/3) : En tant qu'utilisateur porteur des bracelets, j'aimerais recevoir des vibrations des bracelets pour m'indiquer la direction d'un bruit. 
 - ### [US 3.1](/DEVASHISH7777/projet-integration/issues/5) : En tant qu'utilisateur, j'aimerais pouvoir allumer et éteindre mes bracelets pour pouvoir les utiliser en cas de besoin.  
 - ### [US 6](/DEVASHISH7777/projet-integration/issues/8) : En tant qu'utilisateur porteur des bracelets, j'aimerais configurer une certaine séquence de vibration en fonction d'un certain son détecté. (Logan Montalto)
 - ### [US 12](/DEVASHISH7777/projet-integration/issues/14) : En tant qu'utilisateur, j'aimerais avoir accès à une page d'appareillage pour relier mon téléphone à mes bracelets.
 - ### [US 15](/DEVASHISH7777/projet-integration/issues/22) : En tant qu'utilisateur j'aimerais pouvoir télécharger l'application depuis le google play store afin d'être sûr de télécharger une application non malveillante.
 - ### US 16 : En tant qu'utilisateur, j'aimerais qu'un de mes deux bracelets puisse afficher l'heure pour m'en informer.
-- ### [US 17]: En tant qu'utilisateurs, je souhaite avoir un bouton d'urgence sur le bracelt qui contacte le 114
+- ### US 17: En tant qu'utilisateurs, je souhaite avoir un bouton d'urgence sur le bracelt qui contacte le 114
 - ### [US 18](/DEVASHISH7777/projet-integration/issues/17) : En tant qu'utilisateur, j'aimerais pouvoir allumer/eteindre mes bracelets à partir de l'application pour gagner du temps.
+- ### [US 19](/DEVASHISH7777/projet-integration/issues/18) : En tant qu'utilisateur des bracelets, j'aimerais pouvoir configurer la sensibilité des vibrations des bracelets afin de mieux sentir les vibrations.
 
 

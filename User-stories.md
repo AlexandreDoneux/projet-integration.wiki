@@ -1,0 +1,39 @@
+# User stories
+
+- ### [US 1.1](/DEVASHISH7777/projet-integration/issues/1) : En tant qu'utilisateur porteur des bracelets, j'aimerais qu'une lumière s'allume pour m'indiquer un bruit détecté.
+- ### [US 1.2](/DEVASHISH7777/projet-integration/issues/2) : En tant qu'utilisateur porteur des bracelets, j'aimerais que le bracelet vibre pour m'indiquer un bruit détecté. (Thomas Deceuninck)
+
+- ### [US 3.2](/DEVASHISH7777/projet-integration/issues/20) : En tant qu'utilisateur j'aimerais pouvoir appareiller mes bracelets à mon téléphone afin de permettre une communication entre eux. (Alexandre Doneux)
+- ### US 3.3 : En tant qu'utilisateur j'aimerais pouvoir appareiller mes bracelets depuis l'application afin d'avoir une utilisation du produit plus facile.
+- ### US 3.4 : En tant qu'utilisateur j'aimerais pouvoir appareiller mes bracelets à mon téléphone de manière sécurisée afin d'avoir une communication sécurisée et discrète au sein de mon produit.
+- ### [US 4](/DEVASHISH7777/projet-integration/issues/6) : En tant qu'utilisateur porteur du bracelet, j'aimerais pouvoir modifier le seuil minimal pour activer la détection des bruits afin d'adapter la détection de bruits à on environnement. (Sébastien Botty)
+- ### [US 5](/DEVASHISH7777/projet-integration/issues/7) : En tant qu'utilisateur, j'aimerais que mes bracelets détectent des sons particuliers afin de m'en informer. 
+
+- ### [US 10](/DEVASHISH7777/projet-integration/issues/12) : En tant qu'utilisateur, j'aimerais avoir une page d'accueil pour utiliser l'application. 
+
+- ### [US 11](/DEVASHISH7777/projet-integration/issues/13) : En tant qu'utilisateur, j'aimerais avoir accès à une page option pour configurer certains éléments de l'application/bracelet.(Arnaud Waetermans)
+- ### [US 13](/DEVASHISH7777/projet-integration/issues/15) : En tant qu'utilisateur, j'aimerais avoir un bouton d'accueil pour retourner sur la page d'accueil.
+- ### [US 14](/DEVASHISH7777/projet-integration/issues/16) : En tant qu'utilisateur, j'aimerais télécharger l'application pour pouvoir l'utiliser. 
+
+
+
+   ....
+
+## Validations génériques des US
+<b>A discuter en groupe</b>
+Par ex :
+
+La US est couverte par plusieurs tests unitaires, et tous les tests passent Le taux de couverture de test de la US est de min XX % Le client a testé lui-même la US et l'a validée Au moins un autre développeur a fait une "review de code" Le code de la US est déployé sur la branche production La documentation de la US est réalisée ... ]
+
+# Epics
+- ### [EPIC 1](/DEVASHISH7777/projet-integration/issues/18)
+- ### [US 1.3](/DEVASHISH7777/projet-integration/issues/3) : En tant qu'utilisateur porteur des bracelets, j'aimerais recevoir des vibrations des bracelets pour m'indiquer la direction d'un bruit. 
+- ### [US 3.1](/DEVASHISH7777/projet-integration/issues/5) : En tant qu'utilisateur, j'aimerais pouvoir allumer et éteindre mes bracelets pour pouvoir les utiliser en cas de besoin.  
+- ### [US 6](/DEVASHISH7777/projet-integration/issues/8) : En tant qu'utilisateur porteur des bracelets, j'aimerais configurer une certaine séquence de vibration en fonction d'un certain son détecté. (Logan Montalto)
+- ### [US 12](/DEVASHISH7777/projet-integration/issues/14) : En tant qu'utilisateur, j'aimerais avoir accès à une page d'appareillage pour relier mon téléphone à mes bracelets.
+- ### [US 15](/DEVASHISH7777/projet-integration/issues/17) : En tant qu'utilisateur, j'aimerais pouvoir allumer/eteindre mes bracelets à partir de l'application pour gagner du temps.
+- ### [US 15](/DEVASHISH7777/projet-integration/issues/22) : En tant qu'utilisateur j'aimerais pouvoir télécharger l'application depuis le google play store afin d'être sûr de télécharger une application non malveillante.
+- ### US 16 : En tant qu'utilisateur, j'aimerais qu'un de mes deux bracelets puisse afficher l'heure pour m'en informer.
+- ### [US 17]: En tant qu'utilisateurs, je souhaite avoir un bouton d'urgence sur le bracelt qui contacte le 114
+
+

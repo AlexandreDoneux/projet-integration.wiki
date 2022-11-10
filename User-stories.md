@@ -31,9 +31,9 @@ La US est couverte par plusieurs tests unitaires, et tous les tests passent Le t
 - ### [US 3.1](/DEVASHISH7777/projet-integration/issues/5) : En tant qu'utilisateur, j'aimerais pouvoir allumer et éteindre mes bracelets pour pouvoir les utiliser en cas de besoin.  
 - ### [US 6](/DEVASHISH7777/projet-integration/issues/8) : En tant qu'utilisateur porteur des bracelets, j'aimerais configurer une certaine séquence de vibration en fonction d'un certain son détecté. (Logan Montalto)
 - ### [US 12](/DEVASHISH7777/projet-integration/issues/14) : En tant qu'utilisateur, j'aimerais avoir accès à une page d'appareillage pour relier mon téléphone à mes bracelets.
-- ### [US 15](/DEVASHISH7777/projet-integration/issues/17) : En tant qu'utilisateur, j'aimerais pouvoir allumer/eteindre mes bracelets à partir de l'application pour gagner du temps.
 - ### [US 15](/DEVASHISH7777/projet-integration/issues/22) : En tant qu'utilisateur j'aimerais pouvoir télécharger l'application depuis le google play store afin d'être sûr de télécharger une application non malveillante.
 - ### US 16 : En tant qu'utilisateur, j'aimerais qu'un de mes deux bracelets puisse afficher l'heure pour m'en informer.
 - ### [US 17]: En tant qu'utilisateurs, je souhaite avoir un bouton d'urgence sur le bracelt qui contacte le 114
+- ### [US 18](/DEVASHISH7777/projet-integration/issues/17) : En tant qu'utilisateur, j'aimerais pouvoir allumer/eteindre mes bracelets à partir de l'application pour gagner du temps.
 
 

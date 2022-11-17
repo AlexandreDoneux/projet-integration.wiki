@@ -28,7 +28,7 @@ expo login
 expo whoami
 ```
 
-4. Un build eas donnes de base build file pour le play store. Pour avoir un .apk créez un fichier une fichier eas.json qui paramètres un build. Le paramètre ``"buildType": "apk"``indique qu'on veut un fichier .apk. On peut obtenir une forme de base du fichier ``pas.json`` en tapant la commande ``eas build:configure`` dans le terminal.
+4. Un build eas donnes de base build file pour le play store. Pour avoir un .apk créez un fichier une fichier eas.json qui paramètres un build. Le paramètre ``"buildType": "apk"``indique qu'on veut un fichier .apk. On peut obtenir une forme de base du fichier ``eas.json`` en tapant la commande ``eas build:configure`` dans le terminal.
 ```
 {
   "build": {

@@ -12,6 +12,7 @@ Responsable de la prise de notes et du rapport : Thomas Deceuninck
 - US 3.2 communication simple (terminer)
 - US 4 modifier seuil minimal (terminer)
 - tenter une requête de bout en bout
+- merge les fichiers et branches git et réorganiser les fichiers
 - recalculer les tech pour la DB
 
 ## Daily SCRUM meeting

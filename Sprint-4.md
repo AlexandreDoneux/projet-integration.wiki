@@ -1,14 +1,17 @@
 # Rapport sprint 4
 
-- SCRUM master : 
-- Product owner : 
+- SCRUM master : Thomas Deceuninck
+- Product owner : Sébastien Botty
 
 ## Sprint planning meeting
-Responsable de la prise de notes et du rapport : 
+Responsable de la prise de notes et du rapport : Thomas Deceuninck
 
-### Liste des US choisies : 
-
-### Aspects intéressants du déroulement
+- US 20: sélectionner des sons pour pas qu'ils ne soient détectés
+- article sécurité Bluetooth
+- détection des mots en préparation US 5
+- US 3.2 communication simple (terminer)
+- US 4 modifier seuil minimal (terminer)
+- tenter une requête de bout en bout
 
 ## Daily SCRUM meeting
 Responsable de la prise de notes et du rapport : 

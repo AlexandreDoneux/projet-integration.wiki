@@ -12,7 +12,7 @@ Responsable de la prise de notes et du rapport : Thomas Deceuninck
 - finir US 10, 11, 13
 
 ## Daily SCRUM meeting
-Responsable de la prise de notes et du rapport :
+Responsable de la prise de notes et du rapport : //
  
 
 ## Sprint review

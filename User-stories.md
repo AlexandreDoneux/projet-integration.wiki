@@ -16,6 +16,8 @@
 - ### [US 14](/AlexandreDoneux/projet-integration/issues/11) : En tant qu'utilisateur, j'aimerais télécharger l'application pour pouvoir l'utiliser. 
 - ### [US 20]  : ISSUE A CREER En tant qu'utilisateur, j'aimerais sélectionner et désélectionner des sons pour ne pas qu'ils soient détectés à certains moments.
 
+- ### [US21] : ISSUE A CREER En tant qu'utilisateur, j'aimerais avoir une page de détails pour chaque mot enregistré pour pouvoir le modifier (description du mot, enregistrement, choix vibration, écoute du mot)
+
 
 
    ....
